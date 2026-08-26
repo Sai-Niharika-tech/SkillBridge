@@ -1,0 +1,52 @@
+.skill-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 12px;
+  border-radius: 100px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  font-family: var(--font-body);
+  transition: all 0.15s ease;
+}
+.skill-matched {
+  background: var(--green-subtle);
+  color: var(--green);
+  border: 1px solid rgba(16,217,126,0.2);
+}
+.skill-missing {
+  background: var(--red-subtle);
+  color: var(--red);
+  border: 1px solid rgba(255,77,109,0.2);
+}
+.skill-neutral {
+  background: var(--bg-3);
+  color: var(--text-2);
+  border: 1px solid var(--border);
+}
+.skill-user {
+  background: var(--accent-subtle);
+  color: var(--accent);
+  border: 1px solid rgba(108,99,255,0.2);
+}
+.skill-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+.skill-dot.green { background: var(--green); }
+.skill-dot.red { background: var(--red); }
+.skill-remove {
+  display: flex;
+  align-items: center;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: inherit;
+  opacity: 0.6;
+  padding: 0;
+  margin-left: 2px;
+  transition: opacity 0.15s;
+}
+.skill-remove:hover { opacity: 1; }

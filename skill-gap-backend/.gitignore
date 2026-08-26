@@ -1,0 +1,23 @@
+# Maven
+target/
+*.class
+*.jar
+*.war
+
+# IDE
+.idea/
+.vscode/
+*.iml
+.settings/
+.classpath
+.project
+.factorypath
+
+# SECRETS
+application-local.properties
+*.env
+.env
+
+# OS
+.DS_Store
+Thumbs.db

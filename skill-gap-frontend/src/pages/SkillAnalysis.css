@@ -1,0 +1,234 @@
+.analysis-page { padding: 40px 0 80px; min-height: calc(100vh - 60px); }
+.analysis-header { margin-bottom: 36px; }
+.analysis-title { font-size: 1.8rem; font-weight: 700; margin-bottom: 6px; }
+.analysis-sub { color: var(--text-2); font-size: 0.95rem; }
+
+.analysis-layout {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 28px;
+  align-items: start;
+}
+
+/* Mode toggle */
+.mode-toggle {
+  display: flex;
+  gap: 4px;
+  background: var(--bg-2);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 4px;
+  margin-bottom: 20px;
+}
+.mode-btn {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  padding: 9px 16px;
+  border-radius: 8px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-2);
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+.mode-btn.active {
+  background: var(--bg-card);
+  color: var(--text);
+  border: 1px solid var(--border);
+}
+
+/* Section blocks */
+.section-block {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 20px;
+  margin-bottom: 16px;
+}
+
+/* Skill input row */
+.skill-input-row {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+.input-hint { font-size: 0.75rem; color: var(--text-3); }
+
+/* Skill chips */
+.skills-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  margin-top: 14px;
+}
+
+/* Select dropdown */
+.select-wrap { position: relative; }
+.form-select { appearance: none; padding-right: 36px; cursor: pointer; }
+.select-icon {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-3);
+  pointer-events: none;
+}
+
+/* Analyze button */
+.analyze-btn { width: 100%; justify-content: center; }
+
+/* Extracting spinner */
+.extracting-wrap {
+  display: flex;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+/* Extract success banner */
+.extract-success {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-top: 14px;
+  padding: 10px 14px;
+  background: var(--green-subtle);
+  border: 1px solid rgba(16, 217, 126, 0.2);
+  border-radius: var(--radius);
+  color: var(--green);
+  font-size: 0.85rem;
+  font-weight: 500;
+}
+
+/* Extracted skills wrapper */
+.extracted-skills-wrap {
+  margin-top: 16px;
+  padding-top: 16px;
+  border-top: 1px solid var(--border);
+}
+
+/* Skills empty state */
+.skills-empty {
+  margin-top: 14px;
+  padding: 20px;
+  text-align: center;
+  color: var(--text-3);
+  font-size: 0.85rem;
+  background: var(--bg-2);
+  border-radius: var(--radius);
+  border: 1px dashed var(--border);
+}
+
+/* Skills summary badges row */
+.skills-summary {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 12px;
+}
+
+/* Hint text below analyze button */
+.analyze-hint {
+  text-align: center;
+  font-size: 0.8rem;
+  color: var(--text-3);
+  margin-top: 10px;
+}
+
+/* Role placeholder (right panel when no role selected) */
+.role-placeholder {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  padding: 60px 24px;
+  background: var(--bg-card);
+  border: 1px dashed var(--border);
+  border-radius: var(--radius-lg);
+  text-align: center;
+}
+.placeholder-icon {
+  width: 60px;
+  height: 60px;
+  background: var(--bg-3);
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text-3);
+}
+.placeholder-text { color: var(--text-3); font-size: 0.9rem; }
+
+/* Role preview card */
+.role-preview { position: sticky; top: 80px; }
+.role-preview-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 16px;
+  gap: 12px;
+}
+.role-preview-title { font-size: 1.1rem; font-weight: 600; margin-bottom: 8px; }
+.role-meta { display: flex; gap: 6px; flex-wrap: wrap; }
+
+/* Match percentage display */
+.preview-score { text-align: right; flex-shrink: 0; }
+.preview-pct {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1;
+}
+.preview-pct-label { font-size: 0.72rem; color: var(--text-3); }
+
+/* Preview stats row */
+.preview-stats-row {
+  display: flex;
+  gap: 0;
+  margin-bottom: 16px;
+}
+.preview-stat {
+  flex: 1;
+  text-align: center;
+  padding: 8px 0;
+  border-right: 1px solid var(--border);
+}
+.preview-stat:last-child { border-right: none; }
+.preview-stat-val {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 700;
+  line-height: 1;
+}
+.preview-stat-label {
+  display: block;
+  font-size: 0.7rem;
+  color: var(--text-3);
+  margin-top: 3px;
+}
+
+/* Preview sections */
+.preview-section { margin-bottom: 20px; }
+.preview-section-label {
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--text-2);
+  margin-bottom: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+.preview-none { font-size: 0.82rem; color: var(--text-3); }
+
+/* Responsive */
+@media (max-width: 900px) {
+  .analysis-layout { grid-template-columns: 1fr; }
+  .role-preview { position: static; }
+}
